@@ -1,4 +1,4 @@
-# Leilões Judiciais — ferramenta de apoio
+# Leilões Judiciais — ferramenta de apoio - https://meet.google.com/vgt-patm-aqr
 
 Recebe um processo judicial em PDF e automatiza o caminho até o leilão: preenche o checklist processual, resume as etapas do processo, agenda o 1º e o 2º leilão numa agenda com bloqueios, gera o edital de leilão e intimação, atualiza a planilha de leilões e envia por e-mail pra equipe de marketing.
 
